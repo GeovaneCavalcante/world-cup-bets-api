@@ -1,8 +1,11 @@
 import { z } from 'zod';
 
 export const createUserValidation = z.object({
-  name: z.string().min(1, 'Nome e obrigatorio').max(100, 'Nome muito longo'),
-  surname: z
+  firstName: z
+    .string()
+    .min(1, 'Nome e obrigatorio')
+    .max(100, 'Nome muito longo'),
+  lastName: z
     .string()
     .min(1, 'Sobrenome e obrigatorio')
     .max(100, 'Sobrenome muito longo'),

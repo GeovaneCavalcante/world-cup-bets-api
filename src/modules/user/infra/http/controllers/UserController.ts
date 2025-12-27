@@ -57,10 +57,10 @@ export class UserController extends BaseController {
 
   async create(request: Request, response: Response): Promise<Response> {
     try {
-      const { name, surname, email, password } = request.body;
+      const { firstName, lastName, email, password } = request.body;
       const user = await this.userService.create({
-        name,
-        surname,
+        firstName,
+        lastName,
         email,
         password,
       });
@@ -80,10 +80,10 @@ export class UserController extends BaseController {
   async update(request: Request, response: Response): Promise<Response> {
     try {
       const userId = request.userId;
-      const { name, surname, email, password } = request.body;
+      const { firstName, lastName, email, password } = request.body;
       const user = await this.userService.update(userId, {
-        name,
-        surname,
+        firstName,
+        lastName,
         email,
         password,
       });

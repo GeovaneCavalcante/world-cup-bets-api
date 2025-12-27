@@ -217,11 +217,11 @@ const swaggerDefinition: swaggerJSDoc.OAS3Definition = {
             format: 'uuid',
             example: '550e8400-e29b-41d4-a716-446655440000',
           },
-          name: {
+          firstName: {
             type: 'string',
             example: 'Joao',
           },
-          surname: {
+          lastName: {
             type: 'string',
             example: 'Silva',
           },
@@ -259,17 +259,17 @@ const swaggerDefinition: swaggerJSDoc.OAS3Definition = {
       // User Schemas
       CreateUserRequest: {
         type: 'object',
-        required: ['name', 'surname', 'email', 'password'],
+        required: ['firstName', 'lastName', 'email', 'password'],
         properties: {
-          name: {
+          firstName: {
             type: 'string',
-            minLength: 2,
+            minLength: 1,
             maxLength: 100,
             example: 'Joao',
           },
-          surname: {
+          lastName: {
             type: 'string',
-            minLength: 2,
+            minLength: 1,
             maxLength: 100,
             example: 'Silva',
           },
@@ -288,15 +288,15 @@ const swaggerDefinition: swaggerJSDoc.OAS3Definition = {
       UpdateUserRequest: {
         type: 'object',
         properties: {
-          name: {
+          firstName: {
             type: 'string',
-            minLength: 2,
+            minLength: 1,
             maxLength: 100,
             example: 'Joao',
           },
-          surname: {
+          lastName: {
             type: 'string',
-            minLength: 2,
+            minLength: 1,
             maxLength: 100,
             example: 'Silva',
           },
@@ -320,11 +320,11 @@ const swaggerDefinition: swaggerJSDoc.OAS3Definition = {
             format: 'uuid',
             example: '550e8400-e29b-41d4-a716-446655440000',
           },
-          name: {
+          firstName: {
             type: 'string',
             example: 'Joao',
           },
-          surname: {
+          lastName: {
             type: 'string',
             example: 'Silva',
           },

@@ -38,8 +38,8 @@ export class AuthService implements AuthServiceInterface {
     return {
       user: {
         id: user.id,
-        name: user.name,
-        surname: user.surname,
+        firstName: user.firstName,
+        lastName: user.lastName,
         email: user.email,
       },
       tokens,

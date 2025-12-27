@@ -1,8 +1,8 @@
 import { z } from 'zod';
 
 export const updateUserValidation = z.object({
-  name: z.string().min(1).max(100, 'Nome muito longo').optional(),
-  surname: z.string().min(1).max(100, 'Sobrenome muito longo').optional(),
+  firstName: z.string().min(1).max(100, 'Nome muito longo').optional(),
+  lastName: z.string().min(1).max(100, 'Sobrenome muito longo').optional(),
   email: z.string().email('Email invalido').optional(),
   password: z
     .string()

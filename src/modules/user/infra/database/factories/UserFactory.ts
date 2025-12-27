@@ -6,8 +6,8 @@ import { UpdateUserDatabaseDTO } from '@modules/user/infra/database/dto/UpdateUs
 export class UserFactory {
   static toCreateDatabaseDTO(serviceDTO: CreateUserDTO): CreateUserDatabaseDTO {
     return {
-      name: serviceDTO.name,
-      surname: serviceDTO.surname,
+      firstName: serviceDTO.firstName,
+      lastName: serviceDTO.lastName,
       email: serviceDTO.email,
       password: serviceDTO.password,
     };
@@ -16,11 +16,11 @@ export class UserFactory {
   static toUpdateDatabaseDTO(serviceDTO: UpdateUserDTO): UpdateUserDatabaseDTO {
     const databaseDTO: UpdateUserDatabaseDTO = {};
 
-    if (serviceDTO.name !== undefined) {
-      databaseDTO.name = serviceDTO.name;
+    if (serviceDTO.firstName !== undefined) {
+      databaseDTO.firstName = serviceDTO.firstName;
     }
-    if (serviceDTO.surname !== undefined) {
-      databaseDTO.surname = serviceDTO.surname;
+    if (serviceDTO.lastName !== undefined) {
+      databaseDTO.lastName = serviceDTO.lastName;
     }
     if (serviceDTO.email !== undefined) {
       databaseDTO.email = serviceDTO.email;

@@ -14,11 +14,11 @@ export class User {
   @PrimaryGeneratedColumn('uuid')
   id: string;
 
-  @Column({ type: 'varchar', length: 100 })
-  name: string;
+  @Column({ name: 'first_name', type: 'varchar', length: 100 })
+  firstName: string;
 
-  @Column({ type: 'varchar', length: 100 })
-  surname: string;
+  @Column({ name: 'last_name', type: 'varchar', length: 100 })
+  lastName: string;
 
   @Column({ type: 'varchar', length: 255, unique: true })
   email: string;

@@ -14,12 +14,12 @@ export class CreateUsersTable1703700000000 implements MigrationInterface {
             default: 'uuid_generate_v4()',
           },
           {
-            name: 'name',
+            name: 'first_name',
             type: 'varchar',
             length: '100',
           },
           {
-            name: 'surname',
+            name: 'last_name',
             type: 'varchar',
             length: '100',
           },

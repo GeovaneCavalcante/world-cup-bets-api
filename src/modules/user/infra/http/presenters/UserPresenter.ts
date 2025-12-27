@@ -2,8 +2,8 @@ import { User } from '@modules/user/domain/entities/User';
 
 export interface UserPresenter {
   id: string;
-  name: string;
-  surname: string;
+  firstName: string;
+  lastName: string;
   email: string;
   createdAt: string;
   updatedAt: string;
@@ -12,8 +12,8 @@ export interface UserPresenter {
 export function toUserPresenter(user: User): UserPresenter {
   return {
     id: user.id,
-    name: user.name,
-    surname: user.surname,
+    firstName: user.firstName,
+    lastName: user.lastName,
     email: user.email,
     createdAt: user.createdAt.toISOString(),
     updatedAt: user.updatedAt.toISOString(),

@@ -7,8 +7,8 @@ export interface AuthTokensPresenter {
 
 export interface AuthUserPresenter {
   id: string;
-  name: string;
-  surname: string;
+  firstName: string;
+  lastName: string;
   email: string;
 }
 
@@ -21,8 +21,8 @@ export function toAuthPresenter(result: AuthResultDTO): AuthPresenter {
   return {
     user: {
       id: result.user.id,
-      name: result.user.name,
-      surname: result.user.surname,
+      firstName: result.user.firstName,
+      lastName: result.user.lastName,
       email: result.user.email,
     },
     tokens: {

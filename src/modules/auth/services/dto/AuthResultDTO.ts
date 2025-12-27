@@ -2,8 +2,8 @@ import { AuthTokensDTO } from './AuthTokensDTO';
 
 export interface AuthUserDTO {
   id: string;
-  name: string;
-  surname: string;
+  firstName: string;
+  lastName: string;
   email: string;
 }
 
