@@ -1,0 +1,8 @@
+dist
+node_modules
+.env
+.claude
+coverage
+*.log
+.DS_Store
+.docker
